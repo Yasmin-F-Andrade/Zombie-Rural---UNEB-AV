@@ -1,5 +1,5 @@
 # Zombie-Rural---UNEB-AV
-Game for the second semester assessment of the "Digital Games" course at UNEB. Yasmin Freitas, Maria de Novais Oliveira.
+Game for the second semester assessment of the "Digital Games" course at UNEB.
 
 # Key Mechanics:
 - Character movement and rifle attacks
