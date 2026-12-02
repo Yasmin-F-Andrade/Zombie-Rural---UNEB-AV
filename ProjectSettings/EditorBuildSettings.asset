@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/MenuPrincipal.unity
+    guid: 10fe8ff5f3c0a0d4b90385ad83d56196
+  - enabled: 1
+    path: "Assets/Scenes/Sele\xE7\xE3o.unity"
+    guid: 633a132573d555941a57d0f6ecf4039b
+  - enabled: 1
+    path: Assets/Scenes/Objetivos.unity
+    guid: da65fd2d72674e94b89c05332aeb2309
+  - enabled: 1
+    path: Assets/Scenes/Controles.unity
+    guid: 153f1d4ea7e760a4e93f30d150fe871d
+  - enabled: 1
+    path: "Assets/Scenes/Pontua\xE7\xE3o.unity"
+    guid: 421fd7963e4950d4387bbb7ae223b1d4
+  - enabled: 1
+    path: "Assets/Scenes/GameCapit\xE3.unity"
+    guid: 0d40c942d56315d4ea894b97f7f7bf10
+  - enabled: 1
+    path: "Assets/Scenes/GameCapit\xE3o.unity"
+    guid: 045657980b2975a4682b6190db568211
+  - enabled: 1
+    path: Assets/Scenes/TelaFinal.unity
+    guid: fcd9873f30a26fa40855f9a6f0c5aff6
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: 9a4fc110f22e5a84994ef41e6b63b520
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0
