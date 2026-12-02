@@ -29,8 +29,7 @@ public class Spawn : MonoBehaviour
     {
         GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
 
-        if (playerObj != null)
-            player = playerObj.transform;
+        if (playerObj != null)player = playerObj.transform;
 
         InvokeRepeating("GerarInimigo", 5f, intervalo);
     }
@@ -40,10 +39,7 @@ public class Spawn : MonoBehaviour
         if (player == null)
             return;
 
-        spawnligado = Vector2.Distance(
-            transform.position,
-            player.position
-        ) < distSpawn;
+        spawnligado = Vector2.Distance(transform.position, player.position) < distSpawn;
     }
 
     void GerarInimigo()
