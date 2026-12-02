@@ -62,8 +62,7 @@ public class Spawn : MonoBehaviour
 
             limiteAndarilho++;
 
-            if (limiteAndarilho >= limiteMaximo)
-                andarilhoFinal = true;
+            if (limiteAndarilho >= limiteMaximo) andarilhoFinal = true;
         }
 
         if (!fazendeiroFinal)
